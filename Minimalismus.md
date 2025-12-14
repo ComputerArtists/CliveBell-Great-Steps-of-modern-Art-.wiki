@@ -38,3 +38,43 @@ Die Skripte erzeugen Ruhe und Präsenz: Wenige Elemente dominieren den Raum, der
 > Diese Skripte lassen dich genau das erleben: Nichts weiter als Form, Licht und Raum.
 
 Viel Spaß in der Stille des Leuchtens! □ ✨
+
+Donald Judd:
+
+[Judd Foundation](https://juddfoundation.org/)
+
+[Donald Judd und die kinästhetische Raumwahrnehmung - OPUS](https://opus4.kobv.de/opus4-ku-eichstaett/files/43/FINAL_08.06.pdf)
+
+[Praktiker und Philosoph: Der Künstler Donald Judd - e d o c . h u](https://edoc.hu-berlin.de/bitstreams/9ec5b065-23ae-410d-9b08-e95901740d1d/download)
+
+Agnes Martin:
+
+[Agnes Martin - Writings](https://ia600605.us.archive.org/9/items/AgnesMartinWritings/Agnes%20Martin%20-%20Writings%20-%20Agnes%20Martin.pdf)
+
+[Agnes Martin: The Untroubled Mind, 1972 - Robert Spahr](https://www.robertspahr.com/teaching/cpro/agnes_martin-The-Untroubled-Mind-1972.pdf)
+
+[Agnes Martin Speaks about Emotion and Art - Guggenheim Museum](https://www.guggenheim.org/wp-content/uploads/2016/11/guggenheim-agne-martin-speaks-about-emotion-and-art-audio-transcript.pdf)
+
+Dan Flavin:
+
+[Widmungen aus Licht - Kunstmuseum Basel](https://kunstmuseumbasel.ch/de/file/6536/530f715e/FLAVIN_Saalbooklet_DE.pdf)
+
+[Dan Flavin : the architecture of light : Deutsche Guggenheim, Berlin](https://archive.org/download/danfla00flav/danfla00flav.pdf)
+
+[Dan Flavins installations in fluorescent light im Kontext der Minimal ...](http://archiv.ub.uni-heidelberg.de/volltextserver/4940/6/I-Textteil.pdf)
+
+Sol LeWitt:
+
+[SOL LEWITT - Metropol Kunstraum](https://www.metropolkunstraum.de/global/kataloge/Lewitt.pdf)
+
+[Sol LeWitt - Monoskop](https://monoskop.org/images/a/a1/Sol_LeWitt_MoMA_1978.pdf)
+
+[Sol LeWitt_Conceptual Art_Book Art - Art Laboratory Berlin](https://artlaboratory-berlin.org/assets/pdf/Sol_LeWitt_essay_rapp_EN.pdf)
+
+Frank Stella:
+
+[FRANK STELLA: HAD GADYA - Hebrew Union College](https://huc.edu/wp-content/uploads/0-Stella-catalog-FINAL-LR-for-web-1.pdf)
+
+[Frank Stella - MoMA](https://assets.moma.org/documents/moma_catalogue_1945_300299009.pdf)
+
+[frank stella imaginary places](https://nga.gov.au/media/dd/documents/Frank_Stella_Imaginary_places.pdf)
