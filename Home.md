@@ -31,7 +31,7 @@ Inspiriert von Pablo Picasso und Georges Braque
 - Jede Form sampelt Farbe aus einer leicht verschobenen Position → Simultaneität mehrerer Perspektiven  
 - Gedämpfte Farben mit optionalem „Glowing“-Twist (moderner Verrat am Originalstil)
 
-### 3. Pointillismus
+### 3. [Pointillismus](Pointillismus)
 Inspiriert von Georges Seurat und Paul Signac  
 - Reine Punkte (Kreise) mit variierender Dichte  
 - Optische Farbmischung: Aus der Nähe chaotisch, aus Distanz entsteht ein Bild  
