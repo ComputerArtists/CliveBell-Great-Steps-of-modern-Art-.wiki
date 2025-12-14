@@ -31,3 +31,33 @@ Das Originalmotiv bleibt erkennbar, löst sich aber in eine kristalline Struktur
 > Dieses Skript lässt dich genau das tun: Die Realität zerlegen und neu erfinden.
 
 Viel Spaß beim Fragmentieren! 🔷🖼️
+
+Pablo Picasso:
+
+[porträt mit Picasso, um 1954 - Kunstmuseum Pablo Picasso Münster](https://www.kunstmuseum-picasso-muenster.de/fileadmin/content/Wandtexte_Presselounge/Wandtexte_Picasso-Museum.pdf)
+
+[PA B LO P IC A SS O - Galerie Boisserée](https://www.galerie-boisseree.com/images/artists/Picasso/Pablo-Picasso-2025.pdf)
+
+[Pablo Picasso- Was macht seine Kunst so besonders?](https://www.moerike-gymnasium.de/images/2022/Pablo%20Picasso%20%E2%80%93%20Kopie_b90e3e700f4ea75d86cb5ddc2d3bc802.pdf)
+
+Georges Braque:
+
+[Georges Braque. Erfinder des Kubismus](https://www.kunstsammlung.de/press/Medien-Mitteilung_Georges_Braque_K20.pdf)
+
+[Georges Braque. The Museum of Modern Art, New York, in ... - MoMA](https://assets.moma.org/documents/moma_catalogue_1963_300086866.pdf)
+
+[Raumtexte GEORGES BRAQUE. TANZ DER FORMEN](https://www.buceriuskunstforum.de/fileadmin/Dateien/Ausstellungen/54_Braque/Presse/Texte/4_BKF_Raumtexte_Georges_Braque.pdf)
+
+Kubismus:
+
+[Der Weg zum Kubismus](https://archive.org/download/derwegzumkubismu00kahnuoft/derwegzumkubismu00kahnuoft.pdf)
+
+[Kubismus (Bauhausbücher ; 13.)](https://mek.oszk.hu/26300/26355/26355.pdf)
+
+[Kosmos Kubismus Text - Jürg Bürgi](https://www.juerg-buergi.ch/resources/Archiv/Kunst-und-Kultur-Archiv/Kosmos-Kubismus-Text.pdf)
+
+Analythischer Kubismus:
+
+
+
+Die Realität in der bildenden Kunst:
