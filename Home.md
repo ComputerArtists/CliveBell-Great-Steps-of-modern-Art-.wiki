@@ -37,7 +37,7 @@ Inspiriert von Georges Seurat und Paul Signac
 - Optische Farbmischung: Aus der Nähe chaotisch, aus Distanz entsteht ein Bild  
 - Dichte steuerbar – für feine Details oder grobe, vibrierende Flächen
 
-### 4. Minimalismus – Variationen & Kombinationen
+### 4. [Minimalismus](Minimalismus) – Variationen & Kombinationen
 Eine ganze Serie reduzierter, meditativer Skripte:
 
 #### a) Fluoreszierende Stacks (Donald Judd + Dan Flavin)
