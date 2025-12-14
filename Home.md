@@ -19,7 +19,7 @@ Jede Stilrichtung wurde als eigenständiges, interaktives Processing-Skript umge
 
 ## Die entstandenen Stilrichtungen
 
-### 1. Surrealismus – Persistence of Collage
+### 1. [Surrealismus](Surrealismus) – Persistence of Collage
 Inspiriert von Salvador Dalí (schmelzende Uhren, traumhafte Verzerrungen)  
 - Lädt Bilder und verzerrt sie mit sinusbasierter „Schmelz“-Verzerrung  
 - Additive Kollage: Mehrere verzerrte Bilder überlagern sich zu einer surrealen Traumlandschaft  
