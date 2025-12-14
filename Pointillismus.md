@@ -69,3 +69,43 @@ Bei mehreren Schichten: Immer vibrierendere, tiefere Farbwirkung – wie ein leb
 > Dieses Skript lässt dich diese wissenschaftliche Poesie selbst erleben – Punkt für Punkt.
 
 Viel Spaß beim optischen Zaubern! 🎨●
+
+Pointillismus:
+
+[ERWEITERUNG: STRICHELN / TUPFEN - Lehrerfortbildung-bw.de](https://lehrerfortbildung-bw.de/u_matnatech/imp/gym/bp2016/fb3/i01_alg/2_vorlagen/08_strich/08_alg_stricheln_tupfen.pdf)
+
+[Kunstunterricht mit dem Thema: Pointillismus - Waldschule Bochum](https://www.waldschule-bochum.de/19-schulberichte/404-kunstunterricht-mit-dem-thema-pointillismus.html)
+
+[Pointillismus (Punktierstil) bringt Farben auf den Punkt](https://kunsthandel-stepper.ch/wp-content/uploads/2021/12/Walter_Wissmath_V1.pdf)
+
+Impressionismus:
+
+[Impressionismus - Kunst Realschule](https://www.kunst.realschule.bayern.de/fileadmin/user_upload/kunst_rs/1_Bildende_Kunst/Epochen/09/9_AH_Impressionismus.pdf)
+
+[IMPRESSIONISMUS](https://www.koenigswinter.de/de/datei/anzeigen/id/48862,1081/impressionismus.pdf)
+
+[Impressionismus](https://www.koenigswinter.de/de/datei/anzeigen/id/48858,1081/clara_schumacher_impressionismus.pdf)
+
+Neo-Impressionismus:
+
+[Farbe und Licht. Der Neoimpressionist Henri-Edmond Cross](https://www.museum-barberini.de/files/Cross.pdf)
+
+[Neoimpressionisten und ihre Vermittler - KIT - IKB](https://kg.ikb.kit.edu/jehle/downloads/kostka_ws_19_20/Internationalisierung%20Postimpressionisten%202%20KIT.pdf)
+
+[264 Michael F. Zimmermann Die Utopie einer wissenschaftlichen ...](http://archiv.ub.uni-heidelberg.de/artdok/6093/1/Zimmermann_Michael_Die_Utopie_einer_wissenschaftlichen_sozialen_Kunst_1989.pdf)
+
+Georges Seurat:
+
+[Seurat, Charles Blanc, and Naturalist Art Criticism](http://archiv.ub.uni-heidelberg.de/artdok/6136/1/Zimmermann_Michael_Seurat_Charles_Blanc_and_naturalist_art_criticism_1989.pdf)
+
+[VAN GOGH SEURAT SIGNAC - Albertina](https://www.albertina.at/site/assets/files/2168/presskit_seurat-_signac-_van_gogh.pdf)
+
+[Georges Seurat - Gayton Junior Schoo](https://gaytonj.derby.sch.uk/wp-content/uploads/Art-georges-seurat-powerpoint.pdf)
+
+Paul Signac:
+
+[Signac! - Wallraf-Richartz-Museum](https://www.wallraf.museum/fileadmin/user_upload/content/Ausstellungen/2020/2020-10-01_Bon_Voyage__Signac/Rallye/wallraf_Signac-Schueler_und_Lehrer_final_210421.pdf)
+
+[PAUL SIGNAC (1863-1935) PAINTINGS, WATERCOLORS ...](https://resources.metmuseum.org/resources/metpublications/pdf/Paul_Signac_1863_1935_Paintings_Watercolors_Drawings_and_Prints.pdf)
+
+[0044 Paul Signac's Decorative Propaganda of the 1890s](https://journals.ub.uni-heidelberg.de/index.php/rihajournal/article/view/69909)
