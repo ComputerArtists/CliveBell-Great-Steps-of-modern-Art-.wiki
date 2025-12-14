@@ -25,7 +25,7 @@ Inspiriert von Salvador Dalí (schmelzende Uhren, traumhafte Verzerrungen)
 - Additive Kollage: Mehrere verzerrte Bilder überlagern sich zu einer surrealen Traumlandschaft  
 - Lebendige Animation durch zeitbasierte Wellen
 
-### 2. Analytischer Kubismus
+### 2. [Analytischer Kubismus](AnalytischerKubismus)
 Inspiriert von Pablo Picasso und Georges Braque  
 - Zerlegt ein Bild in überlappende Dreiecke, Vierecke und Kreise  
 - Jede Form sampelt Farbe aus einer leicht verschobenen Position → Simultaneität mehrerer Perspektiven  
