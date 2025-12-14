@@ -62,7 +62,7 @@ Analythischer Kubismus:
 
 Die Realität in der bildenden Kunst:
 
-[Zur (aggressiven) Realität der Kunst - Fabian Knecht](https://fabianknecht.de/content/uploads/2021/01/
+[Zur aggressiven Realität der Kunst - Fabian Knecht](https://fabianknecht.de/content/uploads/2021/01/
 OnTheAggressiveRealityofArt_RaimarStange_FabianKnecht_2018.pdf)
 
 [Vier Ebenen des Wirklichen - · Rolf Sachsse](http://www.rolfsachsse.de/wp-content/uploads/2017/11/Vier-Ebenen-des-Wirklichen.pdf)
